@@ -1,0 +1,29 @@
+{
+  "header": {
+    "version": 2,
+    "site": "  HÉLIO "
+  },
+  "streams": [
+    {
+      "name": " GET ",
+      "unit": "ms",
+      "data": [
+        "23",
+        "0"
+      ]
+    },
+    {
+      "name": " Send",
+      "unit": "ms",
+      "data": [
+        "004"
+      ]
+    }
+  ],
+  "frames": [
+    10,
+    2,
+    1,
+    3
+  ]
+}

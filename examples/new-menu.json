@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "unit": "dollars",
+  "items": [
+    {"sku": "000708", "title": "   Assam  茶 ☕️ ", "price": "2.19"},
+    {"sku": "0114", "title": "\t Iced rose lemonade   ", "price": "0.07"},
+    {"sku": "0134", "title": " 水 ", "price": "0"}
+  ]
+}
